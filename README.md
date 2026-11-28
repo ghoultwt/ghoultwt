@@ -1,7 +1,9 @@
 <p align = center> <img width="224" height="210" alt="arcroppedily" src="https://files.catbox.moe/fq5h80.gif" />
-<p align = center> hi⠀⠀५⠀⠀jay /  kaneki 
+<p align = center> hi⠀⠀𑣲⠀⠀jay /  kaneki 🪻
 <p align = center>🪽⠀15 ◝⠀ <ins>blocks freely</ins> ,⠀ male
-<p align = center> <img width="489" height="77" alt="tumblr_08029d778932de412d53fa8e70a194b6_863ae35f_500" src="https://github.com/user-attachments/assets/3252ec6c-ec5e-4d9a-8462-5c5fe287ee68" />
+<p align = center> 
+<img width="200" height="38" alt="tumblr_558f673da650776b30eae7ac539ef8b2_95b0489b_540" src="https://github.com/user-attachments/assets/a8a9710f-169f-4b66-aa2d-505a65e07a4e" />
+
 
 <p align = center>
 c+h <ins>always encouraged</ins> 
