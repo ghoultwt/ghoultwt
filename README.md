@@ -12,3 +12,8 @@ c+h <ins>always encouraged</ins>
 <p align = center
  
  [gunslol](https://guns.lol/puptwt)  ♡  [ata](https://keepsecrets.atabook.org)   ♡   [straw](https://theghoul.straw.page)
+<p align="center">
+  <a href="https://spotify-github-profile.kittinanx.com/api/view?uid=hpyymyioopnmotk09dmpgpxul&redirect=true">
+    <img src="https://spotify-github-profile.kittinanx.com/api/view?uid=hpyymyioopnmotk09dmpgpxul&cover_image=true&theme=novatorem&show_offline=false&background_color=000000&interchange=false&profanity=false&hide_remaster=false&bar_color=2B3254&bar_color_cover=false">
+  </a>
+</p>
