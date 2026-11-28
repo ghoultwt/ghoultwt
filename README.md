@@ -8,6 +8,7 @@
 <p align = center>
 c+h <ins>always encouraged</ins> 
  <p align = center> 
-<p align = center> 
- [gunslol](https://guns.lol/puptwt) 
-  
+
+<p align = center
+ 
+ [gunslol](https://guns.lol/puptwt)  ♡  [ata](https://keepsecrets.atabook.org)   ♡   [straw](https://theghoul.straw.page)
